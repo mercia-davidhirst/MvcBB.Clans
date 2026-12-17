@@ -9,11 +9,12 @@ namespace MvcBB.Clans.Api
     {
         public string Id => "clans";
         public string Name => "Clans";
-        public string Version => "1.0.1";
+        public string Version => "1.0.2";
 
         // Needs core's view slots, added in ModKit 1.1.0.
         public string MinCoreVersion => "1.1.0";
         public string? MaxCoreVersion => null;
+        public string? MinAppVersion => "1.6.3";
 
         public void ConfigureServices(IServiceCollection services, IConfiguration configuration)
         {
